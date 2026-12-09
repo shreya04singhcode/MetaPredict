@@ -1,0 +1,19 @@
+column,dtype,missing_count,missing_percent,unique_values
+record_id,int64,0,0.0,2578
+Cement,float64,0,0.0,537
+FA,float64,0,0.0,347
+GGBS,float64,0,0.0,349
+SF,float64,0,0.0,66
+DG,float64,0,0.0,57
+W/B,float64,0,0.0,547
+Sand,float64,141,5.47,537
+CA,float64,141,5.47,603
+SP,float64,72,2.79,404
+Curing age,int64,0,0.0,21
+Slump,float64,2221,86.15,104
+CS,float64,826,32.04,1433
+STS,float64,2443,94.76,113
+pH(powder),float64,2557,99.19,18
+pH(leachate),float64,2436,94.49,98
+EF,float64,2244,87.04,312
+RCM,float64,2018,78.28,403

@@ -1,0 +1,8 @@
+Curing age,Model,Source_groups_won
+7,Balanced_RF,2
+7,Extra_Trees,9
+7,Gradient_Boosting,3
+28,Balanced_RF,5
+28,Baseline_RF,8
+28,Extra_Trees,5
+28,Gradient_Boosting,6

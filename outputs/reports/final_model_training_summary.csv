@@ -1,0 +1,3 @@
+curing_age,model,training_records,features,training_MAE,training_RMSE,training_R2
+7,ExtraTreesRegressor,242,"['Cement', 'FA', 'GGBS', 'SF', 'DG', 'W/B', 'Sand', 'CA', 'SP']",0.22224369684357131,1.8425407858471956,0.9917844895870247
+28,RandomForestRegressor,783,"['Cement', 'FA', 'GGBS', 'SF', 'DG', 'W/B', 'Sand', 'CA', 'SP']",1.4240048556321594,2.0450170965343837,0.9864854984366576

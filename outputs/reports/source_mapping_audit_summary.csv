@@ -1,0 +1,12 @@
+Metric,Count
+Feature records,2578
+Origin records,2578
+Unique composite keys in Origin,2406
+Matched feature records,2575
+Unmatched feature records,1
+Ambiguous feature records,2
+Eligible measured-CS 7/28-day records,1045
+Eligible ambiguous records,0
+Eligible unmatched records,0
+Eligible 7-day records,252
+Eligible 28-day records,793

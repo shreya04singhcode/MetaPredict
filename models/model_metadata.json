@@ -1,0 +1,40 @@
+[
+    {
+        "curing_age": 7,
+        "model": "ExtraTreesRegressor",
+        "training_records": 242,
+        "features": [
+            "Cement",
+            "FA",
+            "GGBS",
+            "SF",
+            "DG",
+            "W/B",
+            "Sand",
+            "CA",
+            "SP"
+        ],
+        "training_MAE": 0.22224369684357131,
+        "training_RMSE": 1.8425407858471956,
+        "training_R2": 0.9917844895870247
+    },
+    {
+        "curing_age": 28,
+        "model": "RandomForestRegressor",
+        "training_records": 783,
+        "features": [
+            "Cement",
+            "FA",
+            "GGBS",
+            "SF",
+            "DG",
+            "W/B",
+            "Sand",
+            "CA",
+            "SP"
+        ],
+        "training_MAE": 1.4240048556321594,
+        "training_RMSE": 2.0450170965343837,
+        "training_R2": 0.9864854984366576
+    }
+]
